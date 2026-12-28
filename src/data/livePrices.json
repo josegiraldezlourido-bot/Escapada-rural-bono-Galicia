@@ -1,0 +1,305 @@
+{
+  "lastUpdated": "2026-12-28T00:00:00.000Z",
+  "hotels": {
+    "villa-boutique-1880": {
+      "pricePerNight": 200,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://hotelboutique1880.com/"
+    },
+    "hotel-o-semaforo-de-fisterra": {
+      "pricePerNight": 170,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.hotelsemaforodefisterra.com/"
+    },
+    "iberik-augas-santas-balneario-golf": {
+      "pricePerNight": 120,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://iberikhoteles.com/hoteles/iberik-augas-santas-balneario-golf/"
+    },
+    "cabanas-de-mallas": {
+      "pricePerNight": 220,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://cabanasdemallas.com/"
+    },
+    "casa-castineira": {
+      "pricePerNight": 125,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://casacastineira.es/"
+    },
+    "casa-da-muineira": {
+      "pricePerNight": 54,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://casadamuineira.com/es/"
+    },
+    "casa-da-feira": {
+      "pricePerNight": 100,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.casadafeira.com/"
+    },
+    "cabanas-de-vendaval": {
+      "pricePerNight": 100,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://cabanasdevendaval.com/"
+    },
+    "casa-raul": {
+      "pricePerNight": 65,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://casaraul.es/"
+    },
+    "cabanas-narea": {
+      "pricePerNight": 110,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://cabanasnarea.com/"
+    },
+    "a-quinta-da-auga": {
+      "pricePerNight": 190,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.aquintadaauga.com/"
+    },
+    "moradas-no-ulla": {
+      "pricePerNight": 112,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.moradasnoulla.com/"
+    },
+    "hotel-apartamento-miradores-do-sil": {
+      "pricePerNight": 150,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.miradoresdosil.com/"
+    },
+    "casa-do-comediante": {
+      "pricePerNight": 75,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.casadocomediante.es/"
+    },
+    "o-trisquel": {
+      "pricePerNight": 58,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.otrisquel.com/"
+    },
+    "os-tres-teixos": {
+      "pricePerNight": 80,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.ostresteixos.es/"
+    },
+    "casa-vilamor": {
+      "pricePerNight": 76,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.turismo.gal/recurso/-/detalle/2051/casa-vilamor?langId=es_ES"
+    },
+    "pazo-santa-maria": {
+      "pricePerNight": 110,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://pazosantamaria.com/"
+    },
+    "nidos-de-carnota": {
+      "pricePerNight": 190,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.nidosdecarnota.com/"
+    },
+    "casa-de-santa-uxia": {
+      "pricePerNight": 80,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://casadesantauxia.es/"
+    },
+    "pazo-de-brandeso": {
+      "pricePerNight": 120,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.pazodebrandeso.es/"
+    },
+    "enoturismo-maria-manuela": {
+      "pricePerNight": 150,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://mariamanuelaenoturismo.com/"
+    },
+    "parador-de-baiona": {
+      "pricePerNight": 180,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://paradores.es/en/parador-de-baiona"
+    },
+    "cabanitas-del-bosque": {
+      "pricePerNight": 130,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://cabanitasdelbosque.com/"
+    },
+    "casa-grande-de-cristosende": {
+      "pricePerNight": 75,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.casagrandecristosende.es/"
+    },
+    "faro-isla-pancha": {
+      "pricePerNight": 130,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://faroislapancha.es/"
+    },
+    "oca-puerta-del-camino": {
+      "pricePerNight": 90,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.ocahotels.com/hoteles/hotel-oca-puerta-del-camino"
+    },
+    "pazo-los-escudos": {
+      "pricePerNight": 130,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.pazolosescudos.com/"
+    },
+    "parador-hostal-dos-reis-catolicos": {
+      "pricePerNight": 215,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://paradores.es/es/parador-de-santiago-de-compostela"
+    },
+    "parador-costa-da-morte": {
+      "pricePerNight": 150,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://paradores.es/es/parador-costa-da-morte"
+    },
+    "hotel-faro-de-larino": {
+      "pricePerNight": 150,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://xn--hotelfarolario-2nb.com/"
+    },
+    "hotel-castro-do-balneario": {
+      "pricePerNight": 120,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://termasdecuntis.com/"
+    },
+    "reitoral-de-chandrexa": {
+      "pricePerNight": 60,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.chandrexa.com/"
+    },
+    "reitoral-de-parada": {
+      "pricePerNight": 95,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://reitoraldeparada.com/"
+    },
+    "gran-talaso-hotel-sanxenxo": {
+      "pricePerNight": 100,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.hotelsanxenxo.com/"
+    },
+    "augusta-eco-wellness-resort": {
+      "pricePerNight": 110,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.augustasanxenxo.com/ecowellnessresort/"
+    },
+    "hotel-bela-fisterra": {
+      "pricePerNight": 85,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.belafisterra.com/"
+    },
+    "parador-de-cambados": {
+      "pricePerNight": 110,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://paradores.es/en/parador-de-cambados"
+    },
+    "aloia-nature": {
+      "pricePerNight": 120,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.aloianaturealojamientos.es/"
+    },
+    "cabo-do-mundo-casa-rural": {
+      "pricePerNight": 100,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://cabodomundocasarural.com/"
+    },
+    "hotel-casa-de-caldelas": {
+      "pricePerNight": 60,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://hotelcasadecaldelas.com/"
+    },
+    "o-remanso-dos-patos": {
+      "pricePerNight": 85,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://oremansodospatos.com/"
+    },
+    "hotel-monumento-pazo-do-castro": {
+      "pricePerNight": 97,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://pazodocastro.com/"
+    },
+    "parador-de-verin": {
+      "pricePerNight": 85,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://paradores.es/es/parador-de-verin"
+    },
+    "o-almacen": {
+      "pricePerNight": 70,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.turismo.gal/recurso/-/detalle/2016/o-almacen?langId=es_ES"
+    },
+    "hotel-thalasso-cantabrico-las-sirenas": {
+      "pricePerNight": 75,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.resortlassirenas.com/"
+    },
+    "parador-de-ribadeo": {
+      "pricePerNight": 110,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://paradores.es/es/parador-de-ribadeo"
+    },
+    "hotel-balneario-de-compostela": {
+      "pricePerNight": 70,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.hbcompostela.com/"
+    },
+    "hotel-spa-norat-o-grove": {
+      "pricePerNight": 65,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://www.hotelesnorat.com/hotel-spa-norat-o-grove/"
+    },
+    "lobios-caldaria-hotel-balneario": {
+      "pricePerNight": 129,
+      "source": "fallback",
+      "lastUpdated": "2026-12-28T00:00:00.000Z",
+      "directUrl": "https://caldaria.es/lobios-caldaria-hotel-balneario"
+    }
+  }
+}
